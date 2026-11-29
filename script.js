@@ -119,15 +119,20 @@ const translations = {
     "cert.copy": "Kimliyi kopyala",
     "cert.copied": "Kopyalandı",
     "cert.skills": "Bacarıqlar",
-    "cert.date.1": "Sentyabr 2026",
-    "cert.date.2": "Avqust 2026",
+    "cert.date.1": "Noyabr 2026",
+    "cert.date.2": "Sentyabr 2026",
     "cert.date.3": "Avqust 2026",
-    "cert.date.4": "İyul 2026",
+    "cert.date.4": "Avqust 2026",
     "cert.date.5": "İyul 2026",
     "cert.date.6": "İyul 2026",
-    "cert.date.7": "Fevral 2026",
-    "cert.date.8": "Fevral 2026",
-    "cert.date.9": "Fevral 2026",
+    "cert.date.7": "İyul 2026",
+    "cert.date.8": "İyul 2026",
+    "cert.date.9": "May 2026",
+    "cert.date.10": "Mart 2026",
+    "cert.date.11": "Fevral 2026",
+    "cert.date.12": "Fevral 2026",
+    "cert.date.13": "Fevral 2026",
+    "cert.date.14": "Fevral 2026",
 
     "stack.heading": "Texnologiya Stack-i",
     "stack.frontend": "Frontend",
@@ -341,15 +346,20 @@ const translations = {
     "cert.copy": "Copy credential ID",
     "cert.copied": "Copied",
     "cert.skills": "Skills",
-    "cert.date.1": "Sep 2026",
-    "cert.date.2": "Aug 2026",
+    "cert.date.1": "Nov 2026",
+    "cert.date.2": "Sep 2026",
     "cert.date.3": "Aug 2026",
-    "cert.date.4": "Jul 2026",
+    "cert.date.4": "Aug 2026",
     "cert.date.5": "Jul 2026",
     "cert.date.6": "Jul 2026",
-    "cert.date.7": "Feb 2026",
-    "cert.date.8": "Feb 2026",
-    "cert.date.9": "Feb 2026",
+    "cert.date.7": "Jul 2026",
+    "cert.date.8": "Jul 2026",
+    "cert.date.9": "May 2026",
+    "cert.date.10": "Mar 2026",
+    "cert.date.11": "Feb 2026",
+    "cert.date.12": "Feb 2026",
+    "cert.date.13": "Feb 2026",
+    "cert.date.14": "Feb 2026",
 
     "stack.heading": "Tech Stack",
     "stack.frontend": "Frontend",
@@ -674,6 +684,45 @@ const translations = {
       });
     });
   }
+  /* ---------------------------------------------------------
+     Certificate marquee: add copies until the track covers the
+     viewport, so the last logo never leaves an empty tail
+     --------------------------------------------------------- */
+  const marqueeTrack = document.querySelector(".cert-marquee .marquee-track");
+
+  if (marqueeTrack) {
+    const marqueeGroups = marqueeTrack.querySelectorAll(".marquee-group");
+    const marqueeTemplate = marqueeGroups[marqueeGroups.length - 1];
+
+    const layoutMarquee = function () {
+      if (!marqueeTemplate || marqueeGroups.length < 2) return;
+      /* One loop travels a group plus the flex gap. */
+      const step = marqueeGroups[1].offsetLeft - marqueeGroups[0].offsetLeft;
+      if (!step) return;
+      const viewport = marqueeTrack.parentElement.clientWidth;
+
+      /* scrollWidth also counts the hidden hover tooltips, so measure
+         the real trailing edge of the last group instead. */
+      const contentWidth = function () {
+        const last = marqueeTrack.lastElementChild;
+        return last.offsetLeft + last.offsetWidth;
+      };
+
+      while (contentWidth() - step < viewport) {
+        const clone = marqueeTemplate.cloneNode(true);
+        clone.querySelectorAll("a").forEach(function (a) { a.tabIndex = -1; });
+        marqueeTrack.appendChild(clone);
+      }
+
+      const duration = Math.max(24, step / 17);
+      marqueeTrack.style.setProperty("--marquee-shift", -step + "px");
+      marqueeTrack.style.setProperty("--marquee-duration", duration + "s");
+    };
+
+    layoutMarquee();
+    window.addEventListener("resize", layoutMarquee);
+  }
+
   /* ---------------------------------------------------------
      Certificate credential IDs: copy to clipboard (about.html)
      --------------------------------------------------------- */

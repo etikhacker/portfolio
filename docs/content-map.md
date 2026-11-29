@@ -11,7 +11,7 @@ Navigation chain: **Hero (Landing) → Work / Case Studies → About → Contact
    - "Niyə AI-ə fokuslanmışam?" — three reasons
    - Skills / Stack — Next.js, React, TypeScript, Python, FastAPI, Supabase, Claude API, Gemini API
    - Experience timeline — FlyRank AI, CodeAlpha, Mindrift, ASAN Volunteers
-   - Certificates (9) — logo marquee with hover labels + credential list with copyable IDs
+   - Certificates (14) — logo marquee with hover labels + credential list with copyable IDs
 
 3. **Work / Case Studies** (`projects.html` — 12 production projects, each its own card/section)
    - E-Cədvəl / QrupTap
