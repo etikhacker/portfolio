@@ -1,12 +1,19 @@
 # Content Map — Portfolio Site
 
-1. **Home / Hero**
+Navigation chain: **Hero (Landing) → Work / Case Studies → About → Contact**
+
+1. **Home / Hero** (`index.html`)
    - Name, short intro (from identity kit), CTA: "See my work"
 
-2. **About**
-   - Who he is, stack, current roles (FlyRank, CodeAlpha, Mindrift)
+2. **About** (`about.html`)
+   - Profile: portrait, university (Mingəçevir Dövlət Universiteti, 2024–2028),
+     role (Freelance Full-stack + AI Integrator), short bio, social links
+   - "Niyə AI-ə fokuslanmışam?" — three reasons
+   - Skills / Stack — Next.js, React, TypeScript, Python, FastAPI, Supabase, Claude API, Gemini API
+   - Experience timeline — FlyRank AI, CodeAlpha, Mindrift, ASAN Volunteers
+   - Certificates (9) — logo marquee with hover labels + credential list with copyable IDs
 
-3. **Case Studies** (4 cards, each its own section/page)
+3. **Work / Case Studies** (`projects.html` — 12 production projects, each its own card/section)
    - E-Cədvəl / QrupTap
    - EkoAI
    - RentHome AZ

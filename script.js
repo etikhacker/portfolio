@@ -13,13 +13,15 @@ const translations = {
     pageTitle: {
       index: "Ömər Babayev — Full-stack Developer & AI Integrator",
       projects: "Layihələr — Ömər Babayev",
-      contact: "Əlaqə — Ömər Babayev"
+      contact: "Əlaqə — Ömər Babayev",
+      about: "Haqqımda — Ömər Babayev"
     },
     "skip": "Əsas məzmuna keç",
     "logo": "omerAI-mühəndisi",
     "nav.home": "Ana səhifə",
     "nav.projects": "Layihələr",
     "nav.contact": "Əlaqə",
+    "nav.about": "Haqqımda",
     "nav.aria": "Əsas naviqasiya",
     "lang.aria": "Dil seçimi",
     "theme.aria": "Tema seçimi",
@@ -59,6 +61,73 @@ const translations = {
     "about.lead": "Texnologiyanı sadəcə yazmıram — real problemlər üçün işlək sistemlərə çevirirəm.",
     "about.note": "Sürətli prototip. Təmiz interfeys. Production düşüncəsi.",
     "about.body": "IT tələbəsiyəm — Mingəçevir Dövlət Universitetində (2024–2028) təhsil alıram — və paralel olaraq freelance əsaslı vibe coder kimi çalışıram. Mingəçevir, Azərbaycanda yerləşirəm. AI alətlərini (Claude, Cursor və oxşarları) iş prosesimin əsasına qoyaraq, sürətli prompt-əsaslı iterasiyalarla universitet və şəhər səviyyəli real problemləri (cədvəl planlaşdırma, vətəndaş şikayətləri, enerji monitorinqi) həll edən platformalar qururam.",
+
+    "aboutpage.eyebrow": "/ about me",
+    "aboutpage.heading": "Haqqımda",
+    "aboutpage.tagline": "Mingəçevir Dövlət Universitetinin IT tələbəsi, freelance full-stack developer və AI inteqratoru. Texnologiyanı sadəcə yazmıram — real problemlər üçün işlək sistemlərə çevirirəm.",
+    "aboutpage.profile.label": "Profil",
+    "aboutpage.name": "Ömər Babayev",
+    "aboutpage.university": "Mingəçevir Dövlət Universiteti · IT tələbəsi (2024–2028)",
+    "aboutpage.role": "Freelance Full-stack + AI Integrator",
+    "aboutpage.bio": "Mingəçevirdə yaşayıram, universitetdə təhsil alıram və paralel olaraq freelance işləyirəm. AI alətlərini (Claude, Cursor, Gemini) iş prosesimin mərkəzinə qoyuram: cədvəl planlaşdırma, vətəndaş müraciətləri və enerji monitorinqi kimi universitet və şəhər səviyyəli problemlərə həll yolu verən platformalar qururam. Hər layihə sadəcə işləyən deyil — sonradan başqa inkişafçının da davam edə biləcəyi təmiz kod bazası olmalıdır.",
+    "aboutpage.why.title": "Niyə AI-ə fokuslanmışam?",
+    "aboutpage.why.1": "Problemləri daha ağıllı həll etməyə inanıram — texnologiya çətinliyi azaltmalı, onu artırmamalıdır.",
+    "aboutpage.why.2": "AI alətləri ilə insanlara real dəyər yaratmaq mənim üçün motivasiyadır.",
+    "aboutpage.why.3": "Gələcəyin məhsullarını bu gün qurmaq istəyirəm — gözləmək əvəzinə sınamaq.",
+    "aboutpage.stack.title": "Skills / Stack",
+    "aboutpage.stack.body": "Gündəlik istifadə etdiyim texnologiyalar — hər layihədən əvvəl seçdiyim alətlər.",
+    "aboutpage.vibe.body": "Gündəlik işimi <strong>vibe coding</strong> ilə aparıram: fikri prompt-a çevirirəm, AI agentləri ilə tez iterasiya edirəm və nəticəni özüm yoxlayıram — sürətli, amma təmiz və production-ready.",
+    "exp.title": "İş Təcrübəsi",
+    "exp.body": "Paralel olaraq universitetdə təhsil alıram, iş təcrübəsi toplayıram və öz layihələrimi qururam.",
+    "exp.remote": "Remote təcrübələr",
+    "exp.skills": "Bacarıqlar:",
+    "exp.1.org": "Talora · Öz işim",
+    "exp.1.period": "Noy 2026 — indi",
+    "exp.1.dur": "1 ay",
+    "exp.1.place": "Azərbaycan · Ofisdə",
+    "exp.1.note": "Süni intellekt ilə hazırlanıb",
+    "exp.2.period": "Okt 2026 — indi",
+    "exp.2.dur": "2 ay",
+    "exp.2.place": "Bakı, Azərbaycan · Uzaqdan",
+    "exp.3.period": "Noy 2026 — indi",
+    "exp.3.dur": "1 ay",
+    "exp.3.place": "Bakı, Azərbaycan · Uzaqdan",
+    "exp.4.period": "Okt 2026 — indi",
+    "exp.4.dur": "2 ay",
+    "exp.4.place": "Mingəçevir, Orta Aran, Azərbaycan · Ofisdə",
+    "exp.5.period": "Mar 2026 — İyn 2026",
+    "exp.5.dur": "4 ay",
+    "exp.5.place": "Mingəçevir, Orta Aran, Azərbaycan · Ofisdə",
+    "exp.5.b1": "Kompüterlərə və IT avadanlığına texniki dəstək göstərdim",
+    "exp.5.b2": "Şəbəkənin qurulmasına və nasazlıqların aradan qaldırılmasına kömək etdim",
+    "exp.5.b3": "İstifadəçilərin avadanlıq və proqram problemlərini həll etməyə kömək etdim",
+    "exp.5.b4": "Rəqəmsal sistemlər və məlumatla bağlı tapşırıqlara dəstək verdim",
+    "exp.5.b5": "Komanda ilə birgə İT işlərinin problemsiz davam etməsini təmin etdim",
+    "exp.5.skills": "Texniki Dəstək və İT Əməliyyatları",
+    "exp.r1.role": "Backend AI Engineering Intern",
+    "exp.r1.org": "FlyRank AI · uzaqdan, Çikaqo",
+    "exp.r2.role": "Python Programming Intern",
+    "exp.r2.org": "CodeAlpha · uzaqdan, Hindistan",
+    "exp.r3.role": "Senior Python Data Scraping Engineer",
+    "exp.r3.org": "Mindrift · uzaqdan, Amsterdam",
+
+    "cert.heading": "Sertifikatlar",
+    "cert.intro": "AI, bulud texnologiyaları və proqramlaşdırma sahəsində rəsmi sertifikatlar.",
+    "cert.marquee.aria": "Sertifikat verən təşkilatlar",
+    "cert.issued": "verildi",
+    "cert.credential": "Kimlik ID",
+    "cert.copy": "Kimliyi kopyala",
+    "cert.copied": "Kopyalandı",
+    "cert.skills": "Bacarıqlar",
+    "cert.date.1": "Sentyabr 2026",
+    "cert.date.2": "Avqust 2026",
+    "cert.date.3": "Avqust 2026",
+    "cert.date.4": "İyul 2026",
+    "cert.date.5": "İyul 2026",
+    "cert.date.6": "İyul 2026",
+    "cert.date.7": "Fevral 2026",
+    "cert.date.8": "Fevral 2026",
+    "cert.date.9": "Fevral 2026",
 
     "stack.heading": "Texnologiya Stack-i",
     "stack.frontend": "Frontend",
@@ -166,13 +235,15 @@ const translations = {
     pageTitle: {
       index: "Omar Babayev — Full-stack Developer & AI Integrator",
       projects: "Projects — Omar Babayev",
-      contact: "Contact — Omar Babayev"
+      contact: "Contact — Omar Babayev",
+      about: "About — Omar Babayev"
     },
     "skip": "Skip to main content",
     "logo": "omerAI-engineer",
     "nav.home": "Home",
     "nav.projects": "Projects",
     "nav.contact": "Contact",
+    "nav.about": "About",
     "nav.aria": "Main navigation",
     "lang.aria": "Language selection",
     "theme.aria": "Theme selection",
@@ -212,6 +283,73 @@ const translations = {
     "about.lead": "I don't just write technology — I turn it into working systems for real problems.",
     "about.note": "Fast prototypes. Clean interfaces. Production thinking.",
     "about.body": "I'm an IT student at Mingachevir State University (2024–2028), and I work in parallel as a freelance vibe coder based in Mingachevir, Azerbaijan. I put AI tools (Claude, Cursor, and similar) at the center of my workflow, building real university- and city-level solutions — timetable planning, citizen complaints, energy monitoring — through fast, prompt-driven iteration.",
+
+    "aboutpage.eyebrow": "/ about me",
+    "aboutpage.heading": "About",
+    "aboutpage.tagline": "IT student at Mingachevir State University, freelance full-stack developer and AI integrator. I don't just write technology — I turn it into working systems for real problems.",
+    "aboutpage.profile.label": "Profile",
+    "aboutpage.name": "Omar Babayev",
+    "aboutpage.university": "Mingachevir State University · IT student (2024–2028)",
+    "aboutpage.role": "Freelance Full-stack + AI Integrator",
+    "aboutpage.bio": "I live in Mingachevir, study at university and work freelance in parallel. I put AI tools (Claude, Cursor, Gemini) at the center of my workflow: building platforms that solve university- and city-level problems — timetable planning, citizen reporting, energy monitoring. Every project should not only work, but stay clean enough for another developer to pick up later.",
+    "aboutpage.why.title": "Why I focus on AI",
+    "aboutpage.why.1": "I believe problems can be solved more clearly — technology should reduce complexity, not create it.",
+    "aboutpage.why.2": "Using AI tools to create real value for people is what motivates me.",
+    "aboutpage.why.3": "I want to build tomorrow's products today — try it rather than wait for it.",
+    "aboutpage.stack.title": "Skills / Stack",
+    "aboutpage.stack.body": "The technologies I work with daily — the tools I choose before every project.",
+    "aboutpage.vibe.body": "I run my day-to-day work with <strong>vibe coding</strong>: I turn ideas into prompts, iterate fast with AI agents, and verify the output myself — fast, but clean and production-ready.",
+    "exp.title": "Work Experience",
+    "exp.body": "Studying at university while collecting work experience and building my own projects.",
+    "exp.remote": "Remote internships",
+    "exp.skills": "Skills:",
+    "exp.1.org": "Talora · Own business",
+    "exp.1.period": "Nov 2026 — Present",
+    "exp.1.dur": "1 mo",
+    "exp.1.place": "Azerbaijan · On-site",
+    "exp.1.note": "Developed with AI",
+    "exp.2.period": "Oct 2026 — Present",
+    "exp.2.dur": "2 mo",
+    "exp.2.place": "Baku, Azerbaijan · Remote",
+    "exp.3.period": "Nov 2026 — Present",
+    "exp.3.dur": "1 mo",
+    "exp.3.place": "Baku, Azerbaijan · Remote",
+    "exp.4.period": "Oct 2026 — Present",
+    "exp.4.dur": "2 mo",
+    "exp.4.place": "Mingachevir, Aran, Azerbaijan · On-site",
+    "exp.5.period": "Mar 2026 — Jun 2026",
+    "exp.5.dur": "4 mo",
+    "exp.5.place": "Mingachevir, Aran, Azerbaijan · On-site",
+    "exp.5.b1": "Provided technical support for computers and IT equipment",
+    "exp.5.b2": "Assisted in basic network setup and troubleshooting",
+    "exp.5.b3": "Helped users resolve hardware and software issues",
+    "exp.5.b4": "Supported digital systems and data-related tasks",
+    "exp.5.b5": "Collaborated with team members to ensure smooth IT operations",
+    "exp.5.skills": "Technical Support & IT Operations",
+    "exp.r1.role": "Backend AI Engineering Intern",
+    "exp.r1.org": "FlyRank AI · remote, Chicago",
+    "exp.r2.role": "Python Programming Intern",
+    "exp.r2.org": "CodeAlpha · remote, India",
+    "exp.r3.role": "Senior Python Data Scraping Engineer",
+    "exp.r3.org": "Mindrift · remote, Amsterdam",
+
+    "cert.heading": "Certificates",
+    "cert.intro": "Official certificates across AI, cloud technologies and programming.",
+    "cert.marquee.aria": "Certification providers",
+    "cert.issued": "issued",
+    "cert.credential": "Credential ID",
+    "cert.copy": "Copy credential ID",
+    "cert.copied": "Copied",
+    "cert.skills": "Skills",
+    "cert.date.1": "Sep 2026",
+    "cert.date.2": "Aug 2026",
+    "cert.date.3": "Aug 2026",
+    "cert.date.4": "Jul 2026",
+    "cert.date.5": "Jul 2026",
+    "cert.date.6": "Jul 2026",
+    "cert.date.7": "Feb 2026",
+    "cert.date.8": "Feb 2026",
+    "cert.date.9": "Feb 2026",
 
     "stack.heading": "Tech Stack",
     "stack.frontend": "Frontend",
@@ -536,6 +674,52 @@ const translations = {
       });
     });
   }
+  /* ---------------------------------------------------------
+     Certificate credential IDs: copy to clipboard (about.html)
+     --------------------------------------------------------- */
+  const copyButtons = document.querySelectorAll(".cert-copy");
+
+  copyButtons.forEach((btn) => {
+    btn.addEventListener("click", async function () {
+      const value = btn.getAttribute("data-copy") || "";
+      if (!value) return;
+
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(value);
+        copied = true;
+      } catch (e) {
+        /* Clipboard API needs a secure context — fall back to a
+           throwaway textarea so the button still works on http:// */
+        const helper = document.createElement("textarea");
+        helper.value = value;
+        helper.setAttribute("readonly", "");
+        helper.style.position = "absolute";
+        helper.style.left = "-9999px";
+        document.body.appendChild(helper);
+        helper.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch (e2) {
+          copied = false;
+        }
+        document.body.removeChild(helper);
+      }
+
+      if (!copied) return;
+
+      const label = btn.querySelector(".cert-copy-label");
+      btn.classList.add("is-copied");
+      if (label) label.textContent = dict()["cert.copied"];
+
+      clearTimeout(btn.copyTimer);
+      btn.copyTimer = setTimeout(function () {
+        btn.classList.remove("is-copied");
+        if (label) label.textContent = dict()["cert.copy"];
+      }, 1800);
+    });
+  });
+
 })();
 
 /* ---------------------------------------------------------
@@ -602,7 +786,20 @@ const translations = {
     { selector: "#contact-form button[type=submit]", type: "up" },
     { selector: ".footer-logo", type: "up" },
     { selector: ".footer-tagline", type: "up" },
-    { selector: ".footer-col", type: "up" }
+    { selector: ".footer-col", type: "up" },
+    { selector: ".about-avatar", type: "up" },
+    { selector: ".about-identity h3", type: "clip" },
+    { selector: ".identity-meta", type: "up" },
+    { selector: ".identity-bio", type: "up" },
+    { selector: ".identity-socials", type: "up" },
+    { selector: ".why-head h2", type: "clip" },
+    { selector: ".why-list li", type: "up" },
+    { selector: ".stack-group", type: "up" },
+    { selector: ".exp-list li", type: "up" },
+    { selector: ".exp-remote-list li", type: "up" },
+    { selector: ".vibe-note", type: "up" },
+    { selector: ".cert-marquee", type: "up" },
+    { selector: ".cert", type: "up" }
   ];
 
   const seen = new Set();

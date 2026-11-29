@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const pages = ['index.html', 'projects.html', 'contact.html'];
+const pages = ['index.html', 'projects.html', 'about.html', 'contact.html'];
 const js = fs.readFileSync('D:/portfolio/script.js', 'utf8');
 const css = fs.readFileSync('D:/portfolio/styles.css', 'utf8');
 

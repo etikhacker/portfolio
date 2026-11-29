@@ -1,5 +1,5 @@
 const fs = require('fs');
-const pages = ['index.html', 'projects.html', 'contact.html'];
+const pages = ['index.html', 'projects.html', 'about.html', 'contact.html'];
 let ok = true;
 for (const p of pages) {
     const html = fs.readFileSync('D:/portfolio/' + p, 'utf8');

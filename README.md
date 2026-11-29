@@ -14,6 +14,7 @@ This repository contains a fast, responsive, static portfolio website with a tec
 |---|---|
 | Home | Personal introduction, terminal-style workflow, skills, selected projects, and calls to action |
 | Projects | A structured overview of portfolio projects with descriptions, technology tags, and links |
+| About | Profile, university background, why I focus on AI, skills/stack, internship experience, and 9 certifications |
 | Contact | Direct email access and a contact form for collaboration or freelance inquiries |
 | Language support | Azerbaijani and English interface switching |
 | Theme support | Dark and light theme switching, saved in browser storage |
@@ -76,10 +77,11 @@ Then visit [http://localhost:8000](http://localhost:8000).
 portfolio/
 ├── index.html          # Home page
 ├── projects.html       # Projects page
+├── about.html          # About page
 ├── contact.html        # Contact page
 ├── styles.css          # Shared design system and responsive styles
 ├── script.js           # Language, theme, and interaction logic
-├── assets/             # Project screenshots and brand assets
+├── assets/             # Project screenshots, brand assets and certification logos
 ├── vercel.json         # Vercel deployment configuration
 └── README.md           # Project documentation
 ```
