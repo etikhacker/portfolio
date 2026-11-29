@@ -17,7 +17,7 @@ const translations = {
       about: "Haqqımda — Ömər Babayev"
     },
     "skip": "Əsas məzmuna keç",
-    "logo": "omerAI-mühəndisi",
+    "logo": "omarAI-mühəndisi",
     "nav.home": "Ana səhifə",
     "nav.projects": "Layihələr",
     "nav.contact": "Əlaqə",
@@ -244,7 +244,7 @@ const translations = {
       about: "About — Omar Babayev"
     },
     "skip": "Skip to main content",
-    "logo": "omerAI-engineer",
+    "logo": "omarAI-engineer",
     "nav.home": "Home",
     "nav.projects": "Projects",
     "nav.contact": "Contact",
