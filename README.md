@@ -35,8 +35,8 @@ This repository contains a fast, responsive, static portfolio website with a tec
 |---|---|
 | Frontend | HTML5, CSS3, JavaScript, React, Next.js, TypeScript |
 | Backend | Python, FastAPI, REST APIs |
-| Data & Infrastructure | Supabase, PostgreSQL, Vercel |
-| AI | OpenAI API, Gemini, Claude, OpenRouter, prompt engineering |
+| Data & Infrastructure | Supabase, PostgreSQL, Vercel, Cloudflare, Render, Hostinger, Resend |
+| AI | Claude API, Gemini API, Codex, Google AI Studio, MiniMax Code, Manus, Antigravity, Google Stitch, Figma, OpenRouter, DeepSeek |
 | Workflow | Git, GitHub, responsive design, API integration |
 
 ## Design System
